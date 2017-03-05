@@ -1,1 +1,2 @@
-Welcome to the arduino-telegraph wiki!
+# Welcome to the arduino-telegraph wiki!
+Navigate this wiki by following the links to the right.
