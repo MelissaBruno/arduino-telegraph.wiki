@@ -1,1 +1,0 @@
-The following components were used:
