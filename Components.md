@@ -10,6 +10,7 @@ Other components:
 * Breadboard
 * Jumper wires
 * USB cable
-* Popsicle sticks/tape/glue (for creating the knob structure)
+* Popsicle sticks/tape/glue
+       * For creating the structure around the breadboard that helps it to mimmick a telegraph more closely. It is not necessary.
 * Something that will cover over top of the photoresistor
        * I used an old game controller button that was hollow on the inside
