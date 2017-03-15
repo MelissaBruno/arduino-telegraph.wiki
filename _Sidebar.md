@@ -3,3 +3,9 @@
 [Components](https://github.com/MelissaBruno/arduino-telegraph/wiki/Components)
 
 [The Circuit](https://github.com/MelissaBruno/arduino-telegraph/wiki/The-Circuit)
+
+[The LCD](https://github.com/MelissaBruno/arduino-telegraph/wiki/The-LCD)
+
+[The Code](https://github.com/MelissaBruno/arduino-telegraph/wiki/The-Code)
+
+[Resources](https://github.com/MelissaBruno/arduino-telegraph/wiki/Resources)
