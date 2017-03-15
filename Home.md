@@ -6,14 +6,14 @@ Because a binary code of dots and dashes could be sent, one of the telegraph's d
 
 ![A telegraph](http://i.imgur.com/ZMVoOiR.jpg)
 
-A telegraph with a dark wooden operator key
+_A telegraph with a dark wooden operator key._
 
 ### Converting it to an Arduino
-The Arduino Telegraph mimics a telegraph by allowing a user to 'tap' Morse Code to an Arduino, and then displays the message on an LCD. The final design consists of a photoresistor as the key. The photoresistor is initially covered, sending a low voltage to the Arduino. The time in which it is exposed is measured, and depending on the length of this time, is recorded as a dot or a dash. When the user is completed with a letter, holding it open for an extended period of time sends the letter to be matched to it's English counterpart. That letter or number is then printed to an LCD.
+The Arduino Telegraph mimics a telegraph by allowing a user to 'tap' Morse Code to an Arduino, and displays the message on an LCD. Instead of tapping a key to complete a circuit, the key is tapped to expose a photoresistor to light. The photoresistor is initially covered, sending a low voltage to the Arduino. The time in which it is exposed is measured, and depending on the length of this time, is recorded as a dot or a dash. When the user is completed with a letter, holding it open for an extended period of time sends the letter to be matched to it's English counterpart. That letter or number is then printed to an LCD.
 
 To make the system more robust, a back button was added to delete the previous entry. A piezo buzzer is also audible when the photoresistor is exposed. This is to mimic the receiver clicks that operators could use to decode the message.
 
-The following pages will guide you through the project:
+**The following pages will guide you through my project:**
 
 [Components](https://github.com/MelissaBruno/arduino-telegraph/wiki/Components)
 
