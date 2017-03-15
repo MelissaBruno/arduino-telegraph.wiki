@@ -1,3 +1,4 @@
+The main electrical components used are as follows:
 * Arduino Uno ($22, [Amazon](https://www.amazon.com/Arduino-Uno-R3-Microcontroller-A000066/dp/B008GRTSV6))
 * JHD659 LCD ($4.99, [AliExpress](https://www.aliexpress.com/store/product/Character-LCD-Module-LCM-JHD-16X2-JHD659-16X2-10-Color-Aviliable-12529/405418_569380054.html))
 * Photo Cell ($0.95, [Adafruit](https://www.adafruit.com/products/161))
@@ -9,8 +10,7 @@
 Other components:
 * Breadboard
 * Jumper wires
-* USB cable
-* Popsicle sticks/tape/glue
-       * For creating the structure around the breadboard that helps it to mimmick a telegraph more closely. It is not necessary.
-* Something that will cover over top of the photoresistor
-       * I used an old game controller button that was hollow on the inside
+* USB cable (for uploading to board)
+* Popsicle sticks and tape/glue for creating the structure around the breadboard. (This is only to mimic a telegraph more closely and it is not necessary.)
+* Something that will cover over top of the photoresistor.
+* Arduino IDE (free download available [here](https://www.arduino.cc/en/main/software))
