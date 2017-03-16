@@ -14,3 +14,7 @@ Other components:
 * Popsicle sticks and tape/glue for creating the structure around the breadboard. (This is only to mimic a telegraph more closely and it is not necessary.)
 * Something that will cover over top of the photoresistor.
 * Arduino IDE (free download available [here](https://www.arduino.cc/en/main/software))
+
+<p align="center">
+<img src="https://github.com/MelissaBruno/arduino-telegraph/blob/master/media/20170307_200625.jpg?raw=true">
+</p>
