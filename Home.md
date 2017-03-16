@@ -5,7 +5,7 @@ The telegraph is a form of digital, long-distance communication developed in the
 Because a binary code of dots and dashes could be sent, one of the telegraph's developers, Samuel Morse, created Morse Code. Morse Code assigned combinations of dots and dashes to letters and numbers. Because Morse Code came to be internationally accepted and used, the receiver could translate the coded message back to English. Eventually, experienced operators could translate the message just by listening to the length of audible clicks that the receiver made, so eventually some paper receivers were replaced with one that created more pronounced clicking sounds.
 
 <p align="center">
-<img src="http://i.imgur.com/ZMVoOiR.jpg">
+<img src="https://github.com/MelissaBruno/arduino-telegraph/blob/master/media/telegraph.jpg?raw=true">
 <br>
 <b>A telegraph with a dark wooden operator key.</b>
 </p>
