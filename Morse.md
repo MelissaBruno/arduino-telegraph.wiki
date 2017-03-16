@@ -31,7 +31,7 @@ void MClass::clearLetter(){
 }
 ```
 
-### 38-153
+### Lines 38-153
 
 Finally, we have one very long function `toMorseCode` constructed of if-statements. It compares the class variable `letter` to 36 Strings that are combinations of 0's and 1's. These Strings correlate to their alphabetical counterpart, so if `letter` matches, the function returns a String of that English letter or number.
 
@@ -39,9 +39,12 @@ For example, if `letter = "0111"`, then `toMorseCode` returns "J". This function
 
 ```
 /*
- * Removes all entries from String letter
+ * Returns alphanumeric symbol that correlates
+ * to morse code value in String letter
  */
-void MClass::clearLetter(){
-  letter = "";
-}
+String MClass::toMorseCode(){
+  if(letter == "01"){
+    return("A");
+  }
+  if(letter == "1000")...
 ```
