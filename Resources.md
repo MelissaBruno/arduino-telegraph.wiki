@@ -17,3 +17,7 @@
 **Schematics and Breadboard layouts made with Fritzing:**
 
 * Fritzing. _Friends-of-Fritzing_. [http://fritzing.org/home/](http://fritzing.org/home/)
+
+**Telegraph image:**
+
+* Spark Museum. _Telegraph_. n.d. [http://www.sparkmuseum.com/TELEGRAPH.HTM](http://www.sparkmuseum.com/TELEGRAPH.HTM)
