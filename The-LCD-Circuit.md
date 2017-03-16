@@ -5,7 +5,7 @@ The circuit is not overly complex, but the LCD requires a lot of pin connections
 <p align="center">
 <img src="http://i.imgur.com/OwJ1xcW.png">
 <br>
-<b>Figure 1: Schematic</b>
+<b>Figure 1: Schematic for LCD</b>
 </p>
 
 1) The `LED+` and `LED-` pins go to the display and power it's backlight, so `LED-` connects to ground, and `LED+` connects to power through a 220 Ω resistor.
