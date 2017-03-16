@@ -16,6 +16,23 @@ We also need to set the pin for our photoresistor, `sensorPin`, to A0, and speci
 
 Now we are finally to creating a telegraph. Recall that we are using the amount of time that the photoresistor is exposed to determine if the user wants a 0 or a 1 (a dot or a dash). We can determine that time with the function `millis()`, which returns the time that has passed in milliseconds since the Arduino was first powered on. If the voltage being read from the photoresistor goes above 300, then it is exposed. The code calls on `millis()` and records that as `startTime`.
 
+```
+  /*
+   * Measuring the time that the photoresistor is exposed
+   */
+  if(sensorValue > 300){
+    startTime = millis();
+    tone(7, 1250);
+    flag = true;
+  }
+  if(sensorValue < 300 && flag == true){ 
+    endTime = millis();
+    noTone(7);
+    timer = endTime - startTime;
+    timeInSeconds = timer/1000;
+    flag = false;
+```
+
 This if-statement also turns on the piezo buzzer. `tone(7, 1250)` is an Arduino function the defines pin 7 as the pin the piezo is connected to, and the frequency of the tone that it produces. our Boolean `flag` is also set to true. This indicates that a user has started an entry of a 0 or 1, and thus the timer, has been started.
 
 Our next if-statement occurs when the photoresistor is covered again, so it only occurs if `sensorValue` drops below 300 and `flag == true`. The flag is important because otherwise this portion of code would always be executing when the telegraph is at rest and the photoresistor covered.
@@ -32,6 +49,18 @@ When the photoresistor is covered again, it executes a couple additional tasks. 
 
 * If `timeInSeconds` is greater than 0.6, it indicates to the user than they are complete putting in entries of 0's and 1's and wants `letter` in morse.cpp to be printed to the LCD. Line 60 calls on `toMorseCode()`, which returns the appropriate English letter or number that matches `letter`. This is passed to Control's `printLetter` function, which in turn calls on the `print()` function from the LiquidCrystal library. Following this, it immediately calls on `clearLetter()` from Morse.h to reset `letter` for a new entry.
 
+```
+if(timeInSeconds < 0.3) {                             //If time is < 0.3s, a "0" is added to a String
+      morse.dot();
+    }
+    if(timeInSeconds > 0.3 && timeInSeconds < 0.6){       //If time is > 0.3s and < 1s, a "1" is added to the String
+      morse.dash();
+    }
+    if(timeInSeconds > 0.6){                              //If time is > 1s, morse code letter is printed to LCD
+      control.printLetter(morse.toMorseCode());
+      morse.clearLetter();
+```
+
 ### Lines 63-67
 
 The next two if-statements utilize functions from Control.h to move the cursor to the next position as is appropriate. If the cursor is at the end of the 16-column row, it needs to be moved to the next row and set to the first column.
@@ -39,3 +68,15 @@ The next two if-statements utilize functions from Control.h to move the cursor t
 ### Lines 75-79
 
 Finally, our Arduino is listening for the state of the back button to change. When it's state is HIGH, it calls on `backspace()` from Control.h. As mentioned in the library, this will delete the previous entry and move the cursor back one. Because the button I'm using can be held down, but I only wanted it to detect a single press, the flag and delay included in this portion of code is simply to allow a single press to move back one space at a time.
+
+```
+  /*
+   * Backspace
+   */
+  if(switchState == HIGH){
+    backFlag = true;
+    delay(500);
+    control.backspace();
+    backFlag = false;
+  }
+```
