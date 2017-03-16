@@ -1,4 +1,4 @@
-Here is the main class of our Arduino Telegraph that I wrote to take user inputs in the form of photoresistor values, and convert it to Morse Code and display it on the LCD. It utilizes the Control and Morse libraries so that it can contains considerably less code than if I wrote all of the functionality in a single class.
+Here is the main class of our Arduino Telegraph, called "Midterm1" that I wrote to take user inputs in the form of photoresistor values, and convert it to Morse Code and display it on the LCD. It utilizes the Control and Morse libraries so that it can contains considerably less code than if I wrote all of the functionality in a single class.
 
 Just like our libraries, we need to `#include` the headers of the libraries we want to use. In this instance, we only need two: Control.h and Morse.h. We also initialize objects of those classes, `control`, and `morse` to be used in our main, followed by numerous variables that will assist us.
 
