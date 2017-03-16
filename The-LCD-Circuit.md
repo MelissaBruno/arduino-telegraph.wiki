@@ -1,6 +1,6 @@
 The circuit is not overly complex, but the LCD requires a lot of pin connections, so I will initially go over that by itself. The LCD contains 16 pins for power and communication, 14 of which go to a controller chip inside and 2 that go to the actual display itself.
 
-**It is important to note that the pins in the schematic, Figure 1, are in reverse order from the physical order depicted in Figure 2 for readability purposes, so I will be referring to the pins by name as shown in Figure 1. Pin `LED+` is shown at the bottom of the schematic, but is located at the top pin given the orientation of the display in Figure 2.**
+**It is important to note that on both the Arduino and the LCD the pins in the schematic, Figure 1, are in reverse order from the physical order depicted in Figure 2 for readability purposes, so I will be referring to the pins by name as shown in Figure 1. Pin `LED+` is shown at the bottom of the schematic, but is located at the top pin given the orientation of the display in Figure 2.**
 
 <p align="center">
 <img src="http://i.imgur.com/OwJ1xcW.png">
