@@ -14,7 +14,7 @@ The circuit is not overly complex, but the LCD requires a lot of pin connections
 
 3) Now go to the `E` pin, which is the enable pin. This will enable writing data to the LCD. Connect it to the Arduino's pin 11.
 
-4) The read and write, pin `R/W` goes to ground. This puts the controller register in read or write mode, however in the project we will only be writing to the LCD, so it does not need to be in a HIGH state.
+4) The read and write, pin `R/W` goes to ground. This puts the controller register in read or write mode, however in this project we will only be writing to the LCD, so it does not need to be in a HIGH state.
 
 5) The register select, pin `RS`, controls where the characters will appear on the screen and goes to the Arduino pin 12.
 
