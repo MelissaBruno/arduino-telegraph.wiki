@@ -4,7 +4,7 @@
 
 [The LCD Circuit](https://github.com/MelissaBruno/arduino-telegraph/wiki/The-Circuit)
 
-[The Rest of the Circuit](https://github.com/MelissaBruno/arduino-telegraph/wiki/The-LCD)
+[The Rest of the Circuit](https://github.com/MelissaBruno/arduino-telegraph/wiki/The-Rest-of-the-Circuit)
 
 [The Code](https://github.com/MelissaBruno/arduino-telegraph/wiki/The-Code)
 
