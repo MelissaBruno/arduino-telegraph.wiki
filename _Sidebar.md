@@ -16,6 +16,8 @@
 
 * [Morse](https://github.com/MelissaBruno/arduino-telegraph/wiki/Morse)
 
-* [Source Code](https://github.com/MelissaBruno/arduino-telegraph/wiki/Source-Code)
+* [Source Code](https://github.com/MelissaBruno/arduino-telegraph/wiki/Source-Code)\
+
+* [YouTube Video](https://youtu.be/7u5qeSC80Fw)
 
 [Resources](https://github.com/MelissaBruno/arduino-telegraph/wiki/Resources)
