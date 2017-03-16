@@ -2,6 +2,8 @@
 
 [Components](https://github.com/MelissaBruno/arduino-telegraph/wiki/Components)
 
+**Building the Circuit**
+
 [The LCD Circuit](https://github.com/MelissaBruno/arduino-telegraph/wiki/The-LCD-Circuit)
 
 [The Rest of the Circuit](https://github.com/MelissaBruno/arduino-telegraph/wiki/The-Rest-of-the-Circuit)
