@@ -10,4 +10,12 @@
 
 [The Code](https://github.com/MelissaBruno/arduino-telegraph/wiki/The-Code)
 
+* [LiquidCrystal](https://github.com/MelissaBruno/arduino-telegraph/wiki/LiqiudCrystal)
+
+* [Control](https://github.com/MelissaBruno/arduino-telegraph/wiki/Control)
+
+* [Morse](https://github.com/MelissaBruno/arduino-telegraph/wiki/Morse)
+
+* [Source Code](https://github.com/MelissaBruno/arduino-telegraph/wiki/Source-Code)
+
 [Resources](https://github.com/MelissaBruno/arduino-telegraph/wiki/Resources)
