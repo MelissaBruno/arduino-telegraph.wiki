@@ -20,7 +20,7 @@ The circuit is not overly complex, but the LCD requires a lot of pin connections
 
 6) `V0` allows the contrast of the LCD screen to be adjusted and connects to the middle pin of a potentiometer. While we are here, connect one of the outside pins of the potentiometer to power, and the other to ground.
 
-7) Finally, `Vss` and `Vcc` power the chip, so connect them to ground and power, respectively.
+7) Finally, `Vss` and `Vdd` power the chip, so connect `Vss` to ground and `Vdd` power through a 220 Ω resistor.
 
 <p align="center">
 <img src="http://i.imgur.com/pHbXPgn.png">
