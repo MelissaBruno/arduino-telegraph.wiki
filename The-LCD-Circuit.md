@@ -10,7 +10,7 @@ The circuit is not overly complex, but the LCD requires a lot of pin connections
 
 1) The `LED+` and `LED-` pins go to the display and power it's backlight, so `LED-` connects to ground, and `LED+` connects to power through a 220 Ω resistor.
 
-2) Pins `DB0-DB7` are used to send character data to the display, but for the Arduino we only need to use 4 pins. Connect `DB7`, `DB6`, `DB5`, and `DB4` to the Arduino's digital pins 2, 3, 4, and 5, respectively.
+2) Pins `DB0-DB7` are used to send character data to the display. The LCD can operate in either 4 or 8-bit mode. For this project we will only be using 4-bit mode. Connect `DB7`, `DB6`, `DB5`, and `DB4` to the Arduino's digital pins 2, 3, 4, and 5, respectively.
 
 3) Now go to the `E` pin, which is the enable pin. This will enable writing data to the LCD. Connect it to the Arduino's pin 11.
 
