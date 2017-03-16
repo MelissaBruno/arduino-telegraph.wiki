@@ -3,7 +3,7 @@
 <p align="center">
 <img src="https://github.com/MelissaBruno/arduino-telegraph/blob/master/media/telegraph.jpg?raw=true">
 <br>
-<b>A telegraph with a dark wooden operator key.</b>
+<b>A telegraph with a dark wooden operator key. (<i>Spark Museum</i>)</b>
 </p>
 
 ### Defining the Telegraph
