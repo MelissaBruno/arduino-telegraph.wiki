@@ -15,4 +15,4 @@ The Arduino Telegraph mimics a telegraph by allowing a user to 'tap' Morse Code 
 
 To make the system more robust, a back button was added to delete the previous entry. A piezo buzzer is also audible when the photoresistor is exposed. This is to mimic the receiver clicks that operators could use to decode the message.
 
-**The links located on the sidebar will guide you through this project**
+**The links located on the sidebar will guide you through this project.**
